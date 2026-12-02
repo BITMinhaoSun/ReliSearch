@@ -23,7 +23,7 @@
 
 A model can guess the right answer or spend a search retrieving a fact it already knows. Either trajectory can earn the same final-answer reward. ReliSearch trains the model to judge whether its current reasoning supports the next conclusion and whether a search would make that conclusion more reliable.
 
-On seven QA benchmarks, ReliSearch improves weighted Cover Exact Match from **67.2% to 69.3%** over HiPRAG. In the controlled 7B evaluation it averages **1.64 searches per question**, down from **1.76**. The [7B checkpoint](https://huggingface.co/sunminhao/ReliSearch-Qwen2.5-7B) is available by request. Training code is forthcoming.
+On seven QA benchmarks, ReliSearch improves weighted Cover Exact Match from **67.2% to 69.3%** over HiPRAG. In the controlled 7B evaluation it averages **1.64 searches per question**, down from **1.76**. The [7B checkpoint](https://huggingface.co/sunminhao/ReliSearch-Qwen2.5-7B) is available by request. The three Python files contain excerpts of the core method, and the full code will be released after the paper is accepted.
 
 <p align="center">
   <a href="assets/intro.png"><img src="assets/intro.png" width="640" alt="Decision matrix showing when searching or proceeding is appropriate for reliable and unreliable reasoning states"></a>
